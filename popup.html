@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 300px;
+      padding: 20px;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #2c2f33;
+      color: #ffffff;
+      margin: 0;
+    }
+    
+    h2 {
+      margin: 0 0 20px 0;
+      font-size: 18px;
+      color: #7289da;
+    }
+    
+    button {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: none;
+      border-radius: 5px;
+      font-size: 14px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    
+    #muteAll {
+      background: #7289da;
+      color: white;
+    }
+    
+    #muteAll:hover {
+      background: #5b6eae;
+    }
+    
+    #unmuteAll {
+      background: #43b581;
+      color: white;
+    }
+    
+    #unmuteAll:hover {
+      background: #369768;
+    }
+    
+    #status {
+      margin-top: 15px;
+      padding: 10px;
+      border-radius: 5px;
+      text-align: center;
+      font-size: 13px;
+      display: none;
+    }
+    
+    #status.success {
+      background: #43b58144;
+      color: #43b581;
+      display: block;
+    }
+    
+    #status.error {
+      background: #f0464644;
+      color: #f04646;
+      display: block;
+    }
+    
+    #status.info {
+      background: #7289da44;
+      color: #7289da;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <h2>Discord Server Muter</h2>
+  <button id="muteAll">🔇 Mute All Servers</button>
+  <button id="unmuteAll">🔊 Unmute All Servers</button>
+  <div id="status"></div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>
