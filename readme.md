@@ -14,7 +14,11 @@ A Chrome extension to quickly mute or unmute all your Discord servers with a sin
 
 ## 🚀 Installation
 
-### From Source (Recommended)
+### From the Chrome Web Store (Recommended)
+
+Install the published extension directly from the [Chrome Web Store](https://chromewebstore.google.com/detail/discord-server-muter/jbpgiehndgipogchoihhgcnjncjfkhjg?hl=en-GB).
+
+### From Source
 
 1. **Clone or download this repository**
    ```bash
