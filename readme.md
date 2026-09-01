@@ -2,6 +2,14 @@
 
 A Chrome extension to quickly mute or unmute all your Discord servers with a single click - including servers inside folders!
 
+## 💡 Why I Built This
+
+I want most of my Discord servers to stay muted while still receiving notifications from a few important servers.
+
+The problem is that disabling Discord notifications entirely also hides the notifications I actually want. Muting every server one by one is possible, but it is tedious and time-consuming—especially when servers are organized inside folders.
+
+This extension solves that problem with a simple workflow: mute all Discord servers at once, then turn notifications back on only for the servers that matter to you.
+
 ## ✨ Features
 
 - 🔇 **Mute all Discord servers** at once (sets to "Until I turn it back on")
